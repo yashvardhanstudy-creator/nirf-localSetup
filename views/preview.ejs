@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <link rel="shortcut icon" href="https://igu1.ucanapply.com/images/webicon.png" type="image/png">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>View</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    form {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h2 {
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    label {
+      display: block;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: #555;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 2px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+      color: #333;
+      background-color: white;
+      cursor: pointer;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    select:hover {
+      border-color: #667eea;
+    }
+
+    select:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+
+    img {
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    #back {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+  </style>
+</head>
+
+<body>
+
+  <form action=<%=locals.forward%> method="POST">
+    <a href="./"><img id="back" src="./goBackArrow.png" type="png" alt="Go Back"></a>
+    <center style="display: flex; flex-direction: row">
+      <img src="https://d2xe8shibzpjog.cloudfront.net/logo/igu_logo.png" alt="IGU" srcset="">
+    </center>
+
+    <select name="year" id="year" required>
+      <option value="">-- Select Year --</option>
+      <option value="2022-2023">2022-2023</option>
+      <option value="2023-2024">2023-2024</option>
+      <option value="2024-2025">2024-2025</option>
+      <option value="2025-2026">2025-2026</option>
+      <option value="2026-2027">2026-2027</option>
+    </select>
+    Select Program
+
+    <select name="department" id="Depratment" required>
+      <option value="">-- Select Department --</option>
+      <option value="Dept.of_Biotechnology">Dept.of Biotechnology</option>
+      <option value="Dept.of_Botany">Dept.of Botany</option>
+      <option value="Dept.of_Chemistry">Dept.of Chemistry</option>
+      <option value="Dept.of_Commerce">Dept.of Commerce</option>
+      <option value="Dept.of_CSE">Dept.of CSE</option>
+      <option value="Dept.of_Economics">Dept.of Economics</option>
+      <option value="Dept.of_English">Dept.of English</option>
+      <option value="Dept.of_Environmental sciences">
+        Dept.of Environmental sciences
+      </option>
+      <option value="Dept.of_Geography">Dept.of Geography</option>
+      <option value="Dept.of_Hindi">Dept.of Hindi</option>
+      <option value="Dept.of_History">Dept.of History</option>
+      <option value="Dept.of_hotel & Tourism Management">
+        Dept.of hotel & Tourism Management
+      </option>
+      <option value="Dept.of_Law">Dept.of Law</option>
+      <option value="Dept.of_management">Dept.of management</option>
+      <option value="Dept.of_mathematics">Dept.of mathematics</option>
+      <option value="Dept.of_Pharmaceuticl sciences">
+        Dept.of Pharmaceuticl sciences
+      </option>
+      <option value="Dept.of_Physics">Dept.of Physics</option>
+      <option value="Dept.of_Political science">
+        Dept.of Political science
+      </option>
+      <option value="Dept.of_Psychology">Dept.of Psychology</option>
+      <option value="Dept.of_Social work">Dept.of Social work</option>
+      <option value="Dept.of_Yoga ">Dept.of Yoga</option>
+      <option value="Dept.of_Zoology">Dept.of Zoology</option>
+      <option value="Dept.of_Physical education">
+        Dept.of Physical education
+      </option>
+      <option value="New_subject">New subject</option>
+      <option value="NEP2024">NEP2024</option>
+      <option value="PGNEP2024 ">PGNEP2024</option>
+      <option value="Affiliated_colleges">Affiliated colleges</option>
+    </select>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+
+</html>

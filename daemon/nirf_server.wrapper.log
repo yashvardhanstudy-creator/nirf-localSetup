@@ -1,0 +1,20 @@
+2026-02-19 15:18:33 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-19 15:18:33 - Started 7112
+2026-02-19 15:20:34 - Stopping nirf_server.exe
+2026-02-19 15:20:34 - ProcessKill 7112
+2026-02-19 15:20:34 - Found child process: 19700 Name: conhost.exe
+2026-02-19 15:20:34 - Found child process: 16788 Name: node.exe
+2026-02-19 15:20:34 - Stopping process 19700
+2026-02-19 15:20:34 - Send SIGINT 19700
+2026-02-19 15:20:34 - SIGINT to 19700 failed - Killing as fallback
+2026-02-19 15:20:34 - Stopping process 16788
+2026-02-19 15:20:34 - Send SIGINT 16788
+2026-02-19 15:20:34 - SIGINT to 16788 failed - Killing as fallback
+2026-02-19 15:20:34 - Stopping process 7112
+2026-02-19 15:20:34 - Send SIGINT 7112
+2026-02-19 15:20:34 - SIGINT to 7112 failed - Killing as fallback
+2026-02-19 15:20:34 - Finished nirf_server.exe
+2026-02-19 15:20:38 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-19 15:20:38 - Started 1152
+2026-02-19 15:21:54 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-19 15:21:54 - Started 7164
